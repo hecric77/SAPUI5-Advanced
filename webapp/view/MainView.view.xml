@@ -6,16 +6,54 @@
         <content>
             <HBox id="HBoxElements">
                 <Label id="labelEmployees" labelFor="inputEmployee" text="{i18n>labelEmployee}" class="sapUiSmallMargin"/>
-                <Input id="inputEmployee" maxLength="33" width="200px" class="sapUiSmallMarginEnd" liveChange="onValidate"/>
+                <Input id="inputEmployee" value="{/EmployeeId}" maxLength="33" width="200px" class="sapUiSmallMarginEnd"/>
 
-                <Label id="labelCountry" labelFor="slCountry" text="{i18n>labelCountry}" class="sapUiSmallMargin" visible="false"/>
-                <Select id="slCountry" forceSelection="false" visible="false">
+                <Label id="labelCountry" labelFor="slCountry" text="{i18n>labelCountry}" class="sapUiSmallMargin" visible="true"/>
+                <Select id="slCountry" selectedKey="{/CountryKey}" forceSelection="false" items="{/ListCountry}" visible="true">
                     <items>
-                        <core:Item id="itemUS" key="US" text="{i18n>countryUS}"/>
-                        <core:Item id="itemUK" key="UK" text="{i18n>countryUK}"/>
-                        <core:Item id="itemES" key="ES" text="{i18n>countryES}"/>
+                        <core:Item id="item" key="{Key}" text="{Text}"/>
                     </items>
                 </Select>
+                <Button id="btnFilter" text="{i18n>btnFilter}" icon="sap-icon://search" press="onFilter" class="sapUiSmallMarginEnd"/>
+                <Button id="btnClearFilter" text="{i18n>btnClearFilter}" icon="sap-icon://clear-filter" press="onClearFilter" class="sapUiSmallMarginEnd"/>
+            </HBox>
+            <HBox id="HBoxList">
+                <Panel id="PanelList">
+                    <Table id="tableEmployee" items="{/Employees}">
+                        <columns>
+                            <Column id="tableId">
+                                <header>
+                                    <Label id="LabelTableId" text="{i18n>tableId}"/>
+                                </header>
+                            </Column>
+                            <Column id="tableName">
+                                <header>
+                                    <Label id="LabelTableName" text="{i18n>tableName}"/>
+                                </header>
+                            </Column>
+                            <Column id="tableCountry">
+                                <header>
+                                    <Label id="LabelTableCountry" text="{i18n>tableCountry}"/>
+                                </header>
+                            </Column>
+                            <Column id="tableCity">
+                                <header>
+                                    <Label id="LabelTableCity" text="{i18n>tableCity}"/>
+                                </header>
+                            </Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem id="tableItems">
+                                <cells>
+                                    <Label id="ItemID" text="{EmployeeID}"/>
+                                    <Label id="ItemName" text="{LastName}, {FirstName}"/>
+                                    <Label id="ItemCountry" text="{Country}"/>
+                                    <Label id="ItemCity" text="{City}"/>
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </Panel>
             </HBox>
         </content>
     </Page>

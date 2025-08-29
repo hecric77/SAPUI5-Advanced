@@ -1,0 +1,92 @@
+{
+    "EmployeeId": "",
+    "CountryKey": "",
+    "ListCountry": [
+        {
+            "Key": "US",
+            "Text": "Estados Unidos"
+        },
+        {
+            "Key": "UK",
+            "Text": "Reino Unido"
+        },
+        {
+            "Key": "ES",
+            "Text": "Spain"
+        },
+        {
+            "Key": "CO",
+            "Text": "Colombia"
+        },
+        {
+            "Key": "PR",
+            "Text": "Peru"
+        },
+        {
+            "Key": "MX",
+            "Text": "Mexico"
+        }
+    ],
+    "Employees": [
+        {
+            "EmployeeID": "1",
+            "LastName": "Garcia Lopez",
+            "FirstName": "Maria",
+            "Country": "ES",
+            "City": "Madrid",
+            "PostalCode": "28021",
+            "Orders":[
+                {
+                    "OrderID": "208",
+                    "Freight": "65",
+                    "ShipAddress": "Calle Alcala"
+                }
+            ]
+        },
+        {
+            "EmployeeID": "2",
+            "LastName": "Cuartas Jimenez",
+            "FirstName": "Jose Rodrigo",
+            "Country": "CO",
+            "City": "Bogota",
+            "PostalCode": "28021",
+            "Orders":[
+                {
+                    "OrderID": "209",
+                    "Freight": "66",
+                    "ShipAddress": "Calle 155# 9 - 50 Casa 117"
+                }
+            ]
+        },
+        {
+            "EmployeeID": "3",
+            "LastName": "Rico González",
+            "FirstName": "Héctor",
+            "Country": "MX",
+            "City": "Mexico City",
+            "PostalCode": "02970",
+            "Orders":[
+                {
+                    "OrderID": "210",
+                    "Freight": "67",
+                    "ShipAddress": "Avenida Jardín"
+                }
+            ]
+        },
+        {
+            "EmployeeID": "4",
+            "LastName": "Carbajal Zamorategui",
+            "FirstName": "Yadira Amanda",
+            "Country": "MX",
+            "City": "State of Mexico",
+            "PostalCode": "54150",
+            "Orders":[
+                {
+                    "OrderID": "211",
+                    "Freight": "68",
+                    "ShipAddress": "Anahuac 14"
+                }
+            ]
+        }
+    ]
+}
